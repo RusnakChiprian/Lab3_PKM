@@ -1,0 +1,6 @@
+Laboratory work #3
+Programming computer networks
+UDP client-server file transfer using Windows Sockets.
+This file is transmitted using SOCK_DGRAM, sendto() and recvfrom().
+First it is sent as one UDP datagram.
+Then it is sent in 26 UDP fragments.
